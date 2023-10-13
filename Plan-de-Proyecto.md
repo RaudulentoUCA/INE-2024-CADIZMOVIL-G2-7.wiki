@@ -1,0 +1,19 @@
+# PLAN DE PROYECTO
+## Roles asignados
+- Los roles serán fluidos, debido a que cada uno de los integrantes vamos alternando tareas, por establecer roles iniciales, una inicial asignación sería la siguiente:
+- Ostap Kilbasovych: Desarrollador back-end
+- Raul Ariza: Desarrollador front-end
+- David Cerdeiro: Desarrollador full-stack
+## Periodicidad y ubicación de reuniones
+Se harán reuniones de manera semanal en el aula de clase de prácticas, aparte de comunicación continua mediante la aplicación WhatsApp, si fuera necesario una comunicación más fluida, se haría reunión online mediante Discord.
+## Definición de DONE
+1. La funcionalidad y la finalidad deseada deben cumplirse plenamente, siendo esta confirmada por todos los compañeros de trabajo.
+2. Esta nueva funcionalidad no debe afectar a otras ya implementadas anteriormente.
+3. El código debe ser publicado en la rama principal del proyecto.
+4. El código será revisado por al menos un compañero de equipo.
+5. El código ha pasado la comprobación de calidad de Sonar, al menos sin problemas graves y medios.
+## Gestión de conflictos
+Estableceremos el siguiente criterio respecto al siguiente posible conflicto:
+- Ausencia total de un compañero durante tres semanas: Se intentará comunicar con él, en caso negativo, se comunicará al profesor de la asignatura.
+## Selección de herramientas
+Para el desarrollo del proyecto mediante el lenguaje JAVA vamos a emplear el IDE IntellJ, para integrar nuestro código en el repositorio GitHub emplearemos la línea de comandos mediante Git.
