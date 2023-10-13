@@ -5,7 +5,7 @@
 - Raul Ariza: Desarrollador front-end
 - David Cerdeiro: Desarrollador full-stack
 ## Periodicidad y ubicación de reuniones
-Se harán reuniones de manera semanal en el aula de clase de prácticas, aparte de comunicación continua mediante la aplicación WhatsApp, si fuera necesario una comunicación más fluida, se haría reunión online mediante Discord.
+Se harán reuniones de manera semanal en el aula de clase de prácticas, aparte de comunicación continua mediante la aplicación WhatsApp, si fuera necesario una comunicación más fluida, se haría reunión online mediante Discord. Para el ciclo de desarrollo se utilizan Sprints que duran 2 semanas. Al final del cada sprint se resumen los resultados y se realiza una retrospectiva.
 ## Definición de DONE
 1. La funcionalidad y la finalidad deseada deben cumplirse plenamente, siendo esta confirmada por todos los compañeros de trabajo.
 2. Esta nueva funcionalidad no debe afectar a otras ya implementadas anteriormente.
