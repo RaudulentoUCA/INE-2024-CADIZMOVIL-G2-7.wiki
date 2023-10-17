@@ -18,4 +18,10 @@ Estableceremos el siguiente criterio respecto al siguiente posible conflicto:
 ## Selección de herramientas
 Para el desarrollo del proyecto mediante el lenguaje JAVA vamos a emplear el IDE IntellJ, para integrar nuestro código en el repositorio GitHub emplearemos la línea de comandos mediante Git. Para crear un diagrama de casos de uso utilizamos la herramienta Lucidchart, y para el diagrama C4 utilizamos el servicio mermaid.js. Para comprobar la calidad del código estático, se utiliza la herramienta "SonarCloud".
 ## Diagramas casos de uso
-![Client management service use-case diagram](https://github.com/OstapKH/CarClassLab02/blob/master/Client%20management%20service.png)
+### Client/Manager account service
+![Account service](https://github.com/LNU-Ostap-Kilbasovych-Lab-C/Lab-01-CSharp/blob/master/Client%20management%20service.png)
+### Client management service
+![Client management service](https://github.com/LNU-Ostap-Kilbasovych-Lab-C/Lab-01-CSharp/blob/master/Client%20management%20service.png)
+### Manager management service
+![Manager management service](https://github.com/LNU-Ostap-Kilbasovych-Lab-C/Lab-01-CSharp/blob/master/Manager%20management%20service.png)
+
