@@ -18,4 +18,4 @@ Estableceremos el siguiente criterio respecto al siguiente posible conflicto:
 ## Selección de herramientas
 Para el desarrollo del proyecto mediante el lenguaje JAVA vamos a emplear el IDE IntellJ, para integrar nuestro código en el repositorio GitHub emplearemos la línea de comandos mediante Git. Para crear un diagrama de casos de uso utilizamos la herramienta Lucidchart, y para el diagrama C4 utilizamos el servicio mermaid.js. Para comprobar la calidad del código estático, se utiliza la herramienta "SonarCloud".
 ## Diagramas casos de uso
-![](https://drive.google.com/file/d/1xTQXEbaW2i66fTbhqz7Bijy5etbZ4Od4/view?usp=share_link)
+![Client/Managaer account service](https://drive.google.com/file/d/1xTQXEbaW2i66fTbhqz7Bijy5etbZ4Od4/view?usp=share_link)
