@@ -25,3 +25,5 @@ Para el desarrollo del proyecto mediante el lenguaje JAVA vamos a emplear el IDE
 ### Manager management service
 ![Manager management service](https://github.com/LNU-Ostap-Kilbasovych-Lab-C/Lab-01-CSharp/blob/master/Manager%20management%20service.png)
 
+## Diseño de UI
+Figma - https://www.figma.com/file/HwYNkCdLCsPAcfb8nWeSA4/CadizMovil-Design?type=design&node-id=0-1&mode=design&t=tAVUZ6jCwvROWDpP-0
