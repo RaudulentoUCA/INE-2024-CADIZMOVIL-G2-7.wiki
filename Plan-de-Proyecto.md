@@ -24,6 +24,9 @@ Para el desarrollo del proyecto mediante el lenguaje JAVA vamos a emplear el IDE
 ![Client management service](https://github.com/LNU-Ostap-Kilbasovych-Lab-C/Lab-01-CSharp/blob/master/Client%20management%20service.png)
 ### Manager management service
 ![Manager management service](https://github.com/LNU-Ostap-Kilbasovych-Lab-C/Lab-01-CSharp/blob/master/Manager%20management%20service.png)
+### En español
+![Resumen](https://github.com/RaudulentoUCA/IW-2024-CADIZMOVIL-G2-7/blob/4cd4c478b3fb5a2d592e0b6b998097e44b2dcd59/class-diagram.jpeg)
+Contamos con dos grandes grupos para los casos de uso, una para los servicios de los clientes y otra para los servicios de los operadores, además del proceso de autenticación de los usuarios
 
 ## Diseño de UI
 Figma - https://www.figma.com/file/HwYNkCdLCsPAcfb8nWeSA4/CadizMovil-Design?type=design&node-id=0-1&mode=design&t=tAVUZ6jCwvROWDpP-0
