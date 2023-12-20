@@ -1,4 +1,4 @@
-# Diagramas casos de uso
+# DIAGRAMAS DE CASO DE USO
 ## Client/Manager account service
 ![Account service](https://github.com/LNU-Ostap-Kilbasovych-Lab-C/Lab-01-CSharp/blob/master/Client%20management%20service.png)
 ## Client management service
