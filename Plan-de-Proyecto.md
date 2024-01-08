@@ -17,6 +17,3 @@ Estableceremos el siguiente criterio respecto al siguiente posible conflicto:
 - Ausencia total de un compañero durante tres semanas: Se intentará comunicar con él, en caso negativo, se comunicará al profesor de la asignatura.
 ## Selección de herramientas
 Para el desarrollo del proyecto mediante el lenguaje JAVA vamos a emplear el IDE IntellJ, para integrar nuestro código en el repositorio GitHub emplearemos la línea de comandos mediante Git. Para crear un diagrama de casos de uso utilizamos la herramienta genmymodel, al igual que para el modelo conceptual de datos, y para el diagrama C4 utilizamos el servicio mermaid.js. Para comprobar la calidad del código estático, se utiliza la herramienta "SonarCloud".
-
-## Diseño de UI
-Figma - https://www.figma.com/file/HwYNkCdLCsPAcfb8nWeSA4/CadizMovil-Design?type=design&node-id=0-1&mode=design&t=tAVUZ6jCwvROWDpP-0
