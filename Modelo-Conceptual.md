@@ -1,5 +1,5 @@
 # MODELO CONCEPTUAL
-![DIAGRAMA CONCEPTUAL](https://github.com/RaudulentoUCA/IW-2024-CADIZMOVIL-G2-7/blob/main/conceptual-class.jpeg)
+![DIAGRAMA CONCEPTUAL](https://github.com/RaudulentoUCA/IW-2024-CADIZMOVIL-G2-7/blob/main/modelo-conceptual.jpeg)
 
 Debido a la granularidad, nuestra base de datos no tendrá exactamente las mismas tablas que se encuentran en el modelo, sin embargo, las entidades en su esencia son las mismas:
 
