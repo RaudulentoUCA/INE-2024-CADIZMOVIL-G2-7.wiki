@@ -10,3 +10,4 @@ La vista más alejada dentro del modelo C4, se muestra la relación de los actor
 Teniendo en cuenta que un contenedor es una unidad de ejecución independiente, como un almacén de datos, una aplicación gráfica, o de consola, este sería nuestro diagrama.
 ## Diagrama de componentes
 ## Diagrama de clases UML
+![DIAGRAMA CLASES UML](https://github.com/RaudulentoUCA/IW-2024-CADIZMOVIL-G2-7/blob/main/diagramaUML.uml)
