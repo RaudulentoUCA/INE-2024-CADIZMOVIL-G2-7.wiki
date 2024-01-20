@@ -1,5 +1,5 @@
 # DIAGRAMAS DE CASO DE USO
-![DIAGRAMA CU](https://github.com/RaudulentoUCA/IW-2024-CADIZMOVIL-G2-7/blob/4cd4c478b3fb5a2d592e0b6b998097e44b2dcd59/class-diagram.jpeg)
+![DIAGRAMA CU](https://github.com/RaudulentoUCA/IW-2024-CADIZMOVIL-G2-7/blob/main/diagramaCU.jpeg)
 Contamos con dos grandes grupos para los casos de uso, una para los servicios de los clientes y otra para los servicios de los operadores, además del proceso de autenticación de los usuarios.
 
 ## Actores
